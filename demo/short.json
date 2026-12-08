@@ -1,0 +1,29 @@
+{
+  "data_attribution": "Powered by CoinGecko API \u2014 https://www.coingecko.com/en/api/",
+  "checks": [
+    {
+      "order_id": "DEMO-104",
+      "expected_tokens": "0.06",
+      "transaction_url": "https://explorer.solana.com/tx/3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+      "status": "amount_mismatch",
+      "evidence": {
+        "status": "amount_mismatch",
+        "slot": 391988761,
+        "block_time": 1767818876,
+        "expected_base_units": 60000,
+        "credited_base_units": 50000,
+        "reference_checked": false
+      },
+      "coingecko": {
+        "symbol": "USDC",
+        "decimals": 6,
+        "price_usd": "0.9998205263",
+        "snapshot_utc": "2026-12-08T06:23:30+00:00",
+        "source": "https://mcp.api.coingecko.com/mcp",
+        "attribution": "Powered by CoinGecko API \u2014 https://www.coingecko.com/en/api/"
+      },
+      "net_tokens": "0.050000",
+      "current_estimate_usd": "0.049991"
+    }
+  ]
+}

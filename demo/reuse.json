@@ -1,0 +1,17 @@
+{
+  "data_attribution": "Powered by CoinGecko API \u2014 https://www.coingecko.com/en/api/",
+  "checks": [
+    {
+      "order_id": "DEMO-104",
+      "expected_tokens": "0.05",
+      "transaction_url": "https://explorer.solana.com/tx/3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+      "status": "duplicate_receipt"
+    },
+    {
+      "order_id": "DEMO-105",
+      "expected_tokens": "0.05",
+      "transaction_url": "https://explorer.solana.com/tx/3d2mQChCbqM5iogAN5PZw7KGZuVtQq3LbwU8hk55u4iUvYH1XJ7SQVQpWwoZj43MtthBqGBoqGBe9fn4Bo1VznjG",
+      "status": "duplicate_receipt"
+    }
+  ]
+}
